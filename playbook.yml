@@ -1,0 +1,10 @@
+---
+- name: Setup MERN Stack Server
+  hosts: servers
+  become: yes
+
+  roles:
+    - common
+    - dbserver
+    - webserver
+
