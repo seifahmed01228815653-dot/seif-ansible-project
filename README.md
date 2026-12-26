@@ -1,4 +1,4 @@
-# MernSible
+# seif-ansible-project
 
 ## About
 This is a small Ansible project that I made to practice server configuration.
