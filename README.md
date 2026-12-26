@@ -13,9 +13,8 @@ The main idea is to prepare an Ubuntu server for a MERN application.
 - npm
 - PM2
 
-## Project Structure
-
-MernSible/
+## Project Structu
+ seif-ansible-project/
 ├── ansible.cfg
 ├── playbook.yml
 ├── inventory/
